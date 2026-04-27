@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e40badc993e8435071a1f6fa3d03d62a" extends="task" label="Refund Request" max_length="40" name="x_1845605_refund_0_refund_request" type="collection">
+        <element label="Category" max_length="32" name="category" reference="x_1845605_refund_0_category" type="reference"/>
+        <element label="Amount USD" max_length="40" name="amount_usd" type="float"/>
+        <element label="Integration State" max_length="100" name="integration_state" type="string"/>
+        <element label="Rejection Reason" max_length="4000" name="rejection_reason" type="string"/>
+        <element label="Expense Date" max_length="40" name="expense_date" type="glide_date"/>
+        <element label="Amount BRL" max_length="40" name="amount_brl" type="float"/>
+    </element>
+</database>

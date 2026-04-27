@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8755d1819368435071a1f6fa3d03d69b" label="Category" max_length="40" name="x_1845605_refund_0_category" type="collection">
+        <element label="Resolver Group" max_length="32" name="resolver_group" reference="sys_user_group" reference_qual="parent=4194494193e4435071a1f6fa3d03d6c2" reference_qual_condition="parent=4194494193e4435071a1f6fa3d03d6c2" type="reference"/>
+        <element display="true" label="Name" max_length="100" name="name" type="string"/>
+        <index name="index">
+            <element name="resolver_group"/>
+        </index>
+    </element>
+</database>
