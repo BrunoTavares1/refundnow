@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="RefundNow">d895a1d19368c35071a1f6fa3d03d6d2</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint>List of Categories</hint>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Categories</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1845605_refund_0_category</name>
+        <order>100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-28 14:26:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>03c6e5559368c35071a1f6fa3d03d6b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Categories</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="RefundNow" source="x_1845605_refund_0">15f3090193e4435071a1f6fa3d03d673</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
+        <sys_update_name>sys_app_module_03c6e5559368c35071a1f6fa3d03d6b6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-28 14:26:52</sys_updated_on>
+        <timeline_page/>
+        <title>Categories</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</application>
+        <file_path/>
+        <instance_id>cadd9e25ffeb3214c80bf8e4fc4fd98d</instance_id>
+        <instance_name>dev367799</instance_name>
+        <name>sys_app_module_03c6e5559368c35071a1f6fa3d03d6b6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="RefundNow">d895a1d19368c35071a1f6fa3d03d6d2</application><assessment/><device_type/><filter/><hint>List of Categories</hint><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Categories</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1845605_refund_0_category</name><order>100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-28 14:26:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>03c6e5559368c35071a1f6fa3d03d6b6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Categories</sys_name><sys_overrides/><sys_package display_value="RefundNow" source="x_1845605_refund_0">15f3090193e4435071a1f6fa3d03d673</sys_package><sys_policy/><sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope><sys_update_name>sys_app_module_03c6e5559368c35071a1f6fa3d03d6b6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-28 14:26:52</sys_updated_on><timeline_page/><title>Categories</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1056717640</payload_hash>
+        <record_name>Categories</record_name>
+        <reverted_from/>
+        <source>e59b8d0d93e4435071a1f6fa3d03d696</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-28 14:26:52</sys_created_on>
+        <sys_id>0b27e1959368c35071a1f6fa3d03d601</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dd47c596d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-28 14:26:52</sys_updated_on>
+        <type>Module</type>
+        <update_guid>0727e1954068c3503daaab687a89de00</update_guid>
+        <update_guid_history>0727e1954068c3503daaab687a89de00:-1056717640</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Categories">3f19a1599368c35071a1f6fa3d03d606</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-28 14:35:23</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>4289cf82bf1949f88bc933a43e169c19</sys_id>
+        <sys_metadata>03c6e5559368c35071a1f6fa3d03d6b6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Categories</sys_name>
+        <sys_package display_value="RefundNow" source="x_1845605_refund_0">15f3090193e4435071a1f6fa3d03d673</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
+        <sys_scope_delete display_value="">4e314cd365644b08a1918fb8cf68cdf1</sys_scope_delete>
+        <sys_update_name>sys_app_module_03c6e5559368c35071a1f6fa3d03d6b6</sys_update_name>
+        <sys_update_version display_value="sys_app_module_03c6e5559368c35071a1f6fa3d03d6b6">0b27e1959368c35071a1f6fa3d03d601</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-28 14:35:23</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

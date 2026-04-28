@@ -4,13 +4,13 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>c935f101936c435071a1f6fa3d03d669</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>8361a1d99328c35071a1f6fa3d03d6a1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>opened_by</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>4935f101936c435071a1f6fa3d03d66a</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>4b61a1d99328c35071a1f6fa3d03d6a2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>category</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>c535f101936c435071a1f6fa3d03d66b</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>c761a1d99328c35071a1f6fa3d03d6a3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>.split</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>4535f101936c435071a1f6fa3d03d66c</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>4761a1d99328c35071a1f6fa3d03d6a4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>state</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>c135f101936c435071a1f6fa3d03d66d</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>c361a1d99328c35071a1f6fa3d03d6a5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>expense_date</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>4135f101936c435071a1f6fa3d03d66e</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>4361a1d99328c35071a1f6fa3d03d6a6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -88,13 +88,13 @@
             <element>assignment_group</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>cd35f101936c435071a1f6fa3d03d66e</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>cf61a1d99328c35071a1f6fa3d03d6a6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -102,13 +102,13 @@
             <element>.end_split</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>4d35f101936c435071a1f6fa3d03d66f</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>4f61a1d99328c35071a1f6fa3d03d6a7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
@@ -116,13 +116,13 @@
             <element>description</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>c935f101936c435071a1f6fa3d03d670</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>cb61a1d99328c35071a1f6fa3d03d6a8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -130,27 +130,13 @@
             <element>rejection_reason</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>4935f101936c435071a1f6fa3d03d671</sys_id>
+            <sys_created_on>2026-04-28 14:01:45</sys_created_on>
+            <sys_id>4b61a1d99328c35071a1f6fa3d03d6a9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>work_notes</element>
-            <position>10</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-04-27 20:49:41</sys_created_on>
-            <sys_id>c535f101936c435071a1f6fa3d03d672</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_1845605_refund_0_refund_request" sys_domain="global" view="Default view">8d0be18993e8435071a1f6fa3d03d69a</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-04-27 20:49:41</sys_updated_on>
+            <sys_updated_on>2026-04-28 14:01:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
