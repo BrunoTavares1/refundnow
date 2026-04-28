@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="catalog_script_client">
+    <catalog_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_catalog>true</applies_catalog>
+        <applies_extended>false</applies_extended>
+        <applies_req_item>false</applies_req_item>
+        <applies_sc_task>false</applies_sc_task>
+        <applies_target_record>false</applies_target_record>
+        <applies_to>item</applies_to>
+        <cat_item display_value="Refund Request">d3884e55936cc35071a1f6fa3d03d659</cat_item>
+        <cat_variable>IO:2cc026d19320075071a1f6fa3d03d642</cat_variable>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Validate Future Date</name>
+        <order/>
+        <published_ref/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        return;
+    }
+
+    // 1. Tratamento do formato da data para evitar "Invalid Date" no JS
+    var year, month, day;
+    
+    if (newValue.indexOf('/') > -1) {
+        // Se estiver no formato dd/MM/yyyy (ex: 30/04/2026)
+        var parts = newValue.split('/');
+        day = parseInt(parts[0], 10);
+        month = parseInt(parts[1], 10) - 1; // O JS conta os meses de 0 (Jan) a 11 (Dez)
+        year = parseInt(parts[2], 10);
+    } else if (newValue.indexOf('-') > -1) {
+        // Se estiver no formato padrão de banco yyyy-MM-dd
+        var parts = newValue.split('-');
+        year = parseInt(parts[0], 10);
+        month = parseInt(parts[1], 10) - 1;
+        day = parseInt(parts[2], 10);
+    }
+
+    // Cria a data de forma segura
+    var selectedDate = new Date(year, month, day);
+
+    // 2. Pega a data de hoje e zera as horas para comparar apenas o dia
+    var today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    // 3. Lógica de Validação
+    if (selectedDate > today) {
+        // Exibe um banner de erro no topo do formulário
+        g_form.addErrorMessage('The expense date cannot be in the future.');
+        
+        // Limpa o valor para forçar a obrigatoriedade da UI Policy depois
+        g_form.clearValue('expense_date');
+    }
+}]]></script>
+        <sys_class_name>catalog_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-28 21:25:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>df564f999324075071a1f6fa3d03d6bf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Validate Future Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="RefundNow" source="x_1845605_refund_0">15f3090193e4435071a1f6fa3d03d673</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
+        <sys_update_name>catalog_script_client_df564f999324075071a1f6fa3d03d6bf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-28 21:41:33</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <va_supported>true</va_supported>
+        <variable_set/>
+        <view/>
+    </catalog_script_client>
+</record_update>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Refund Request">d3884e55936cc35071a1f6fa3d03d659</catalog_item>
+        <catalog_variable>IO:05316e919320075071a1f6fa3d03d6db</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-28 19:32:10</sys_created_on>
+        <sys_id>87dcee999360075071a1f6fa3d03d603</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>amount_brl</sys_name>
+        <sys_package display_value="RefundNow" source="x_1845605_refund_0">15f3090193e4435071a1f6fa3d03d673</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_87dcee999360075071a1f6fa3d03d603</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-28 19:32:10</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Mandatory Fields">4c2aea559360075071a1f6fa3d03d6f0</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>amount_brl</variable>
+        <variable_set/>
+        <visible>ignore</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=87dcee999360075071a1f6fa3d03d603"/>
+</record_update>
