@@ -4,7 +4,7 @@
         <acls/>
         <active>true</active>
         <annotation/>
-        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=56487000,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=82055000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>27800</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -15,7 +15,7 @@
         <flow_priority/>
         <generation_source/>
         <internal_name>refund_request_lifecycle</internal_name>
-        <label_cache>[{"name":"33b0ac1e-1870-49e5-95df-37a777b49a3c.record","label":"1 - Update Record➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"dde33f75-f673-49b2-add9-0be02bb1a029":["record"],"6fde89f5-143d-46fa-91a1-0c6a79129ab4":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Refund Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_1845605_refund_0_category","column_name":"resolver_group","usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["assignment_group"]}},{"name":"Created_1.current.state","label":"Trigger - Record Created➛Refund Request Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_1845605_refund_0_refund_request","column_name":"state","choices":[{"used":false,"label":"Requested","image":"","reference":false,"rawLabel":"Requested","selected":false,"missing":false,"value":"1","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Approval","image":"","reference":false,"rawLabel":"Awaiting Approval","selected":false,"missing":false,"value":"2","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Payment","image":"","reference":false,"rawLabel":"Awaiting Payment","selected":false,"missing":false,"value":"4","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Completed","image":"","reference":false,"rawLabel":"Completed","selected":false,"missing":false,"value":"7","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"8","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}}],"usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["state"],"a203fb04-6a3e-4df1-b4bb-f722201f995b":["condition"]}},{"name":"60c5ca84-63ce-4e55-886d-6174db682a47.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"613d6214-ad77-4723-862d-cf318c478c9e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"33b0ac1e-1870-49e5-95df-37a777b49a3c":["record"],"60c5ca84-63ce-4e55-886d-6174db682a47":["record"],"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["record"],"ff92a3a1-cdad-4e02-9ae1-ce4d8df567f7":["record"],"f07c8835-c7a5-481c-b722-854c63bbd543":["record"],"b133c244-f641-4fb5-90f9-ef5e829d3158":["record"],"df251fe2-4f36-44cb-93d8-9085e48b1141":["conditions"]},"attributes":{}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Refund Request Record➛Requester➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"60c5ca84-63ce-4e55-886d-6174db682a47":["approval_conditions"]}}]</label_cache>
+        <label_cache>[{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Refund Request Record➛Requester➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"60c5ca84-63ce-4e55-886d-6174db682a47":["approval_conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"33b0ac1e-1870-49e5-95df-37a777b49a3c":["record"],"60c5ca84-63ce-4e55-886d-6174db682a47":["record"],"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["record"],"ff92a3a1-cdad-4e02-9ae1-ce4d8df567f7":["record"],"f07c8835-c7a5-481c-b722-854c63bbd543":["record"],"b133c244-f641-4fb5-90f9-ef5e829d3158":["record"],"df251fe2-4f36-44cb-93d8-9085e48b1141":["conditions"]},"attributes":{}},{"name":"60c5ca84-63ce-4e55-886d-6174db682a47.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"613d6214-ad77-4723-862d-cf318c478c9e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.state","label":"Trigger - Record Created➛Refund Request Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_1845605_refund_0_refund_request","column_name":"state","choices":[{"used":false,"label":"Requested","image":"","reference":false,"rawLabel":"Requested","selected":false,"missing":false,"value":"1","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Approval","image":"","reference":false,"rawLabel":"Awaiting Approval","selected":false,"missing":false,"value":"2","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Payment","image":"","reference":false,"rawLabel":"Awaiting Payment","selected":false,"missing":false,"value":"4","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Completed","image":"","reference":false,"rawLabel":"Completed","selected":false,"missing":false,"value":"7","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"8","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}}],"usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["state"],"a203fb04-6a3e-4df1-b4bb-f722201f995b":["condition"]}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Refund Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_1845605_refund_0_category","column_name":"resolver_group","usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["assignment_group"]}},{"name":"33b0ac1e-1870-49e5-95df-37a777b49a3c.record","label":"1 - Update Record➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"dde33f75-f673-49b2-add9-0be02bb1a029":["record"],"6fde89f5-143d-46fa-91a1-0c6a79129ab4":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
         <master_snapshot>ceff9ae193ac475071a1f6fa3d03d6cb</master_snapshot>
         <master_snapshot_digest/>
         <name>Refund Request Lifecycle</name>
@@ -36,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f5a5eb559328075071a1f6fa3d03d6f7</sys_id>
-        <sys_mod_count>29</sys_mod_count>
+        <sys_mod_count>31</sys_mod_count>
         <sys_name>Refund Request Lifecycle</sys_name>
         <sys_overrides/>
         <sys_package display_value="RefundNow" source="x_1845605_refund_0">15f3090193e4435071a1f6fa3d03d673</sys_package>
@@ -44,7 +44,7 @@
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_update_name>sys_hub_flow_f5a5eb559328075071a1f6fa3d03d6f7</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:57</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:06</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
@@ -85,14 +85,14 @@
         <identifier>f5a5eb559328075071a1f6fa3d03d6f7</identifier>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-04-29 15:20:57</sys_created_on>
-        <sys_id>9d2dfaad9360875071a1f6fa3d03d6a3</sys_id>
+        <sys_created_on>2026-04-29 22:27:06</sys_created_on>
+        <sys_id>2fae943193ac875071a1f6fa3d03d676</sys_id>
         <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:57</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:06</sys_updated_on>
         <trigger display_value="">a2ffdae193ac475071a1f6fa3d03d6c6</trigger>
     </sys_trigger_runner_mapping>
-    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f5a5eb559328075071a1f6fa3d03d6f7^sys_idNOT IN9d2dfaad9360875071a1f6fa3d03d6a3"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f5a5eb559328075071a1f6fa3d03d6f7^sys_idNOT IN2fae943193ac875071a1f6fa3d03d676"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=f5a5eb559328075071a1f6fa3d03d6f7"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=f5a5eb559328075071a1f6fa3d03d6f7^sys_idNOT INb1a5eb559328075071a1f6fa3d03d6fd"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -316,10 +316,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-28 23:51:54</sys_created_on>
         <sys_id>0488eb1d9328075071a1f6fa3d03d6d9</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>33b0ac1e-1870-49e5-95df-37a777b49a3c</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VVTW/iMBD9K8jnKEoIIMptBUJaqdtKdMWlW0XGnoAl56P+oLCI/76TxAkRVC2VekHLKTNvxn5veJM8H4jgZEIGwIPwLhyxKIyifhD0x4NwNYpWYZ9HFCAkHsloClipgOWKY7yl0paJw2GqgBrgcegzqxRk5nhEnAtdSLpfujLMsI2QHHEyeX7xSEEVnmhAkcnhDLqWkqQrkFi6aDidczT7oox5zmyKvGLRJO9d58whvZ8zRLCppBMGHoGdgYwDEkmo1OCRlGacmlztycQoiwkUzR8zuW8rNiIztdCU7rT4izcPgrIuAVTG3BDaMHYDqtPJjBr6hCczY1U7r1ww0PVMOCTUSjPt5uqCx8KIPKtbDF3JpjuXNs0e6omQ9oDO/2E1koCi1Fkyr2UlT5v8bdGQnIusGomTKHNGZRtRY5RYWVPSORCQUM04pUUhsnVcqHwrqmakkvpriYGfyPwN79RinfmUlbx9nCr155ifVeklVaIU8QuPweajR/ReTyXV+iQFZxi/2pJJLcxJiKspVCOIKyeUzUyJwvzAq7bgiB89Z/rV8COHsbuToTpnnoy/i8PxYDgKhjHysRmPg+ZBwasFbS6XYFHhvUWLf20lriDcrMTvygjvC3BbcZG77/b2HmrA7cTw23ZifEs74WTc/FJ8tgpB/8OXbcdJlft1Zw20wZf/HxsEEe9fOv4M/Zrfr2DV+H0uQHL9Ds3G7JAiLQNxTfvM8A7sLR3Yfgi+zfXhKKh+N+T9/+Z78PIP970h2gYJAAA=</values>
@@ -340,10 +340,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 15:14:12</sys_created_on>
         <sys_id>1a9bb2e99360875071a1f6fa3d03d601</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>dde33f75-f673-49b2-add9-0be02bb1a029</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/9WV227UMBCGX6XK9WZlx8km6R2iqoQERdoWblAVje1xa+QcSJzSsuq7YyfZU7sUChSJu/XYE//zz3zrT6tAy+A4iGUmZa4oUZRSQklCI5phhlykixSjLJgFFZToTrYo6la69Q2Y3gdWK8Y4AUExpFlKwjjHJMwTqUKWQpqmPM6BifmYd3/vMqXuGgN3H6cPuIi41ka2WAXHny5nQQOtu8tiGxyvHmz9qlgDHI07ulyrfaje3jV+LWvRl1jZQq+Db6fMk2nn6M2J23FJXg6dBXhrsZLodCgwHc6CEioJtm7vNpEWQb6vzDZwrSs7FlrCbae/uZtZ5M8pdJWJyYTNspgMGsPqBCyc27YXtm83ftVaYDd6IlFBb+zr3dh44H1jdV2NKRa4WWfXpi+rs9GRYPOBnX70nROBjS/UK3eXuyrU+XX9dbkWeaqrwZKpRFMLMJsVWNtq3lsvZxX0+uKQ22P4sN9ocDhYQtPo6qpo2vpGD/c59eX8yrjFXJn6q5PZ6atqDsKXOnedgPmpi58M4Y/Qal/3O/cZl+zv/FDpLz2+8XMkKUlZTkSYRgkLYyIg5JnkIfBIJXG8yBacBvezoLvrXhvouq1jrlXFl94XPPo3OVUMZg9OF8PA+WTR6sa+cvJucPLnfjZRl9GnBplF27nd+eaWvNuCZnGyIEnh9PSVLMj6R4uuxs4+Zm057B8tN/vPI+8XBK/Juxjm7XABE3yPYm93c4/Oxo0JveiZ6I0ze4C8jPxH5E1l/Tl6e17vk7fn9j8BT3DOFcc8pFyIME4xC7MI0hATIpiKGCGp+g3wfoZb/PT07jxyVW210gKGJm6BIyIGDpjkbEGyNCEpBaoWCpgkTC4S8QRvn1FYlM9/6n4ueQ3c2b7mw5VM5G3nfx+85U584o49zd2I2e+8eK65eON7hyVoU4xz9AMYH9T2l8H8kZI9WkGpoYWF0mikG7hiyHmR51OdI7Ti+tTf5Hs4orlP9l5jHd/ujkdk77bz5cC+eDxTHdpisqXwHyhU3ZbgJ2Ko8OH/QZxTTFmUhfkicv8HyJKQS8ZC6v4fEAFVJF/mIb78DgZdHPYACwAA</values>
@@ -364,10 +364,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 00:04:26</sys_created_on>
         <sys_id>3b5b63919368075071a1f6fa3d03d665</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>60c5ca84-63ce-4e55-886d-6174db682a47</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1YW2/aPBj+K5WvKZ9DSBq4q4oqbdpBot1uShUZ2wFPxmGx05UP8d/3JnYOg5bBxi667gbh9+A875vn8SF3ayQYGqKLKOnxwaCHpx7GPsZRQHHk86l/EV74hGLUQYosOERmnKYZg/EDkXlhWK+vMk4MZ7HXpXmWcWU2G/AzoZeSrD67MLDQuZAM/Gh4d99BS5LBjIZnaLjech0KSZIplxA6rjBtYzSrZTFmKc0XgCsWlfGdyxw5z9mbEXggqYCDO4g/Gq4YBxwJkZp30IIoRkyardDQZDkYoGb2UclVHTEXytg6F+RRi//hwX6viEs4FEZdD+ph7PpjzcmIGHIDM1OTZ3W7UkG5ti1hPCG5NFdtmw34uDQiVTbFkKmsslOZL9QH2xBUT9B6HbkGEHxZ1Fkgt2UlN/P027gCeS1U2RFXokwpkfWIGJOJaW4KOGvEJS9bvCDLpVCzeJmlD6JMBiiL7kzCoJvI9Bs8U4uZ6hJa4O5CV0n3Guyj0vyZZKIo4j1MA8mbDtIrfSWJ1k0p0MP4a14gsYW5EuKyC7YFRR7NxNJcwlMeuMO86Ti6T+lebtGGSna6hu2PsRf1gxAHMaDIFYtx9SfjX3OuzS7zx6X/bFz7j9PBAVgrHdw6sFvYnQrKYVz6fhRBmXb2wTqcBrz9GnCWRgSWPU9oIMIvSAOurBcvgp/xn/dDP4Cfi8THXs/DEQ+jiA4woVEYBn2/4RAggBqIBHoTDXM3SjjBEn8AjIralw4HyMjheBago7uGF6NmW1S/qYyO5r0jaf78Wu+Fr4noubjd6rK17PT5zyiieNwnJWBBfVPwKOxNwwGO2DlL8PS8H/nBOaEcn/PQC3jAQhp4/h9QEfb2rcwseoKkieCyfXiqHLtianmOE9UBqHZEde1gPQfXSaocPrWDlPlbO8jppBVh/JK09ZoOUnQv2XhrI/mS5pnao4B4LnTJjGeV0Io4ThEHgKwU8dai3BbENvhf0YP/Tw9/vx76wV6qtQ7nNatpqpgoEOuWKuzKzPWYf+HU6Eu1+nT3xEW7mwJEMExXXaASmfFss7nfVdBvznac2g5oQX1vzyXXP2uJ01pzznNJbb01p0PndJrrn+om/8Ik91ruMXQv15JBwy2WQ4OA7u0PVxNkYU/QcIJUqvgEdSaoiIoLcpVmiABwtaO0rdebjbXkGXETeK1hk83ISpeRms45A26W1h8scSkGZz/Fd7MDelLpb5Tzs5Ftym6bqmtUhdP2RezsdTcuoJzpv1vR3vOCk+15/X/yO8WlKa6vFbChwep3Qk3efwePESZYTBYAAA==</values>
@@ -388,10 +388,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 14:18:46</sys_created_on>
         <sys_id>4eee2a619320875071a1f6fa3d03d698</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>df251fe2-4f36-44cb-93d8-9085e48b1141</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyt3MrEhgo0G2AJttLt0tQJBVzlyZVkkqaGP7vHYqUbdiKbaEOkGBv5nBIvpl5b0j52zLmNL6M6TSZ5tPpcDJOkn4/SUajPsFplvVHJEsyPIg7scQLBp4WZ4LB8AGL0o3Nk8FFoRWMkf/BNExTbgqBn74Grw/BBWbInAuqmYwvv33vxAXWsK+FNZfLnalTgQmcMQGudwHZDlD7VKyHqJrztk/by6LPfkJp6qAknZj9tExSBhhyLAzrxAssKbZKP60tmmF6I8XGMOfSwo6xc/5p+DOcO0mcX84gKsL83HqIQpK8Ob/GFt9aXRJb6uBK5ooTZnw+KMtxKezVts073BSWK+mX+LD9aiXKhfzs0xGvN6hrApbSAAhWuEAd8hBGfjtXj19qlDMuq5yESaEIlLEeYWs1z0rr8CxjJtgCNkILIAKX98jVnFeLAcuiey9g0M2FeoRDDb+XXUwc8C7kFXdnYL+uzF+x5i6KP2Gbikw5F8AQ5EtoVKmrVD4gIkpTTWgsjd8rXnUcJa8ENmYTOaQc/Sgdbp+HEDHySXNLiOaF/QBbPLAQ3KpTa2N4kILTDeWIkpQ7FKZZIH+XsANdLq+AOZZRlHZJqSHJdrX6x1gweQfN/mUE5vdl9Ft7tRTe8ahr4V1th92UiiDBPdunpg2CBNOzSXCQJO9JhHD429Nge1X5FByRVkoPkoxu+GSUtsjncktb+wppzfMTINQ8v3HMjLKnl1AFmuecCdp008zcxM5N0/t/3jRvkuQAiCJfPS4Fl9WzAYC+FvuHB6mXpTs8q+i1da84GzZkXwM4sip6bq2EE+DUSriFs6M7j6cBYt3vK8rs9vraGATQP5sA+r3zCGC5DnOdyIac1y9FV83a/9n5411/oODWgnTVJLBWZ6Ztz+yt9gXcb6XgbbL5mesXOHfmJ+ULiuy8ZguYw9JwHvL6RY+c3jO7Ob32oso+YvFf03xgHKoLVYX3Cs/T9OAXUrb1POU5WkDleAGvaM0IkMMgrBnKVSkpCu/nDZFcJXOujQ3O+43mCwP9yEiBMCM7Z1HlHa29W17Ex+OoU/kxj+pAwmkmgkCiKpBoHUi7sNs0rcEZH6fnblozzEVVDfg0KrbKybRW+oXGdaSQBxhxYlc7EVR6VlC/3/aaJNDY/o5gfRff2edvTYThbNDDo3E/TZMkTeg4mYzH6WSU5SM8HuQbjSJkJIFuCjvnQBXYHtXUqOuc7Pcf31LbNpoTUNUUvFbSfUb3xjZysKC+UQ3rOPDQUDKlBMNyp6PcwT3xxyzgD3wdvrmu8i7+dSr53W6mvakx16/1bij5X5L/KNlHR7EJS3qTlJKLyTgdXwxyOrqYUjy8wNNsOO5TRgb5OZ8C338BGKjjIscVAAA=</values>
@@ -412,10 +412,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 15:14:12</sys_created_on>
         <sys_id>569bb2e99360875071a1f6fa3d03d608</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>6fde89f5-143d-46fa-91a1-0c6a79129ab4</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/9WV227UMBCGX6XK9WZlx8km6R2iqoQERdoWblAVje1xa8k5kDilZdV3x06yp3ZbKFAk7uKxx/7n93zxl1WgZXAcxDKTMleUKEopoSShEc0wQy7SRYpRFsyCCkp0K1sUdSvd+AZM7wOrFWOcgKAY0iwlYZxjEuaJVCFLIU1THufAxHzMu793mVJ3jYG7z9MGLiKutZEtVsHxl8tZ0EDrzrLYBserB1O/KtYAR+OWLtdqH6q3d40fy1r0JVa20Ovg+ynzZJo5enfiZlySl0NnAd5arCQ6HQpMh7OghEqCrdu7TaRFkB8rsw1c68qOhZZw2+nv7mQW+XUKXWViMmEzLCaDxrA6AQvntu2F7duNX7UW2I2eSFTQG/t2NzYu+NhYXVdjigVu1tm16cvqbHQk2Gywcx9950Rg4wv1yt3hrgp1fl1/W65FnupqsGQq0dQCzGYE1raa99bLWQW9vjjk9hg+7DcaHBaW0DS6uiqatr7Rw3lOfTm/Mm4wV6b+5mR2+qqag/Clzt1NwPzUxU+G8Gdota/7g9vGJfszP1X6a4/vfB9JSlKWExGmUcLCmAgIeSZ5CDxSSRwvsgWnwf0s6O66twa6buuYu6ria+8LHv2bnCoGsweni6HhfLJodWPfOHk3OPlzP5uoy+hzjcyibd/u7Lkl77agWZwsSFI4PX0lC7L+aNHV2NnHrC2H+aPlZv5l5P2C4DV5F0O/HS5ggu9R7P1u7tHZODGhF70QvbFnD5CXkf+IvKmsP0dvz+t98vbc/ifgCc654piHlAsRxilmYRZBGmJCBFMRIyRVvwHez3CLn+/enUeuqq1WWsBwiVvgQCUpi5DmbEGyNCEpBaoWCpgkTC549CRvbxrvI8qXP3U/l7wG7mxf8+FKJvK2/b8P3nInPnHHnuduxOx3Xjx3uXjj7w5L0KYY++gJGB/U9pfBfErJHq2gFAqLslAajXQNVww5r/J8qnOEVlyf+pP8HY5o7pO9d7GOb3fGI7J3r/P1wL543FMd2mKypfAbFKpuS/AdMVT48H8Q5xQdWFmYLyL3P0CWhFwyFlL3f0AEVJF8nYf48gd+LgH6AAsAAA==</values>
@@ -436,10 +436,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 12:36:32</sys_created_on>
         <sys_id>748756e1936c475071a1f6fa3d03d638</sys_id>
-        <sys_mod_count>17</sys_mod_count>
+        <sys_mod_count>19</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>f07c8835-c7a5-481c-b722-854c63bbd543</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+2XXW+jOBSG/0rFdZy1wRDTu1GSait1p1Lanb2YHSHjj8YSgQyYTrNV//saMIGENNPupJUq7V18/MF7Xp8nB74+Ooo75w4OmSAUIzJBLoQIBoHHKIpjL2AxjAV2Rk5KV8KszAXLcm7G9zQpq8Dj4zQXVAseoTEr81yk+unJzHNVrBO6+WKXmQhbqoSbeef867eRs6a5OVGL3Dl/3Jt6qaSExiIxSxetpn2NerOuxjxj5croilQbvLI7Z3bm7HJmZsymSg4aOeJBi5QLo0PSpBAjZ0VTTnWWb5xznZcmYHLm12my2a5YqlQ3ea7oQ6H+MQ/23GqdFCYxZj3YDiPrTxOWM6rpjTmZ6TLf2pUpJorGEi4kLRM97ceaBddrrbK02aJpnLS7s6RcpZ8bQ5ztAb3rKAsjQqyrPCvlTVryZpn9WLQiL1RaO2JTTDJGk+2Iap2ruNSVnEenVLeHzG7Ch+2WKjHXH9WioyIr89qkxXx6vZhFf326nf4+X0SL+c3t4nJ6O692iETUR6/oeq3Su2idZ/eqVmjyXY3vEjMYyyT7YRIr1F06pqwyZ2yujo4vTHxWh7/QXFUP/cMcYzZXKv9M1fdSXNaFJyXyUBAAhKAHMIoDEBLhAyh8in0XB37gOk8jp9gU04QWReexudzoe1lZ1DhuvY3q62nSrCu02sxytdafjLx7YR19GrUw+kcrn3aF3juzA/IhQgT7AfQjo6dMeQTbH7kwORZ6COeinj9bbOdfierPBbeo3tYVejgBS+sgdtXfe/a5mbCsusdZtZEO1qbKD7BK4Adi1ab167DueL3L6o7bqoiairWi61PfC0gXkZDg2ANejH2AQykBgQQDLChkvssnGLH/AORPMTzegGRXxSxLuaryKnoYFto0xb9LCD0+GRK3N3vS1ih7vE370g7JtdANYleHDrDQeadqkBjCj4TdqVrkjtm71O3Y/S50CU6C2IcECEkIwN6EgBC5LggCyhHCjEv4tu0O8mPVLHvvnlqtRFbqSCb0rkcaHOLV/j+9jqsXKGm5mqf136NV9KxES1ecZYmg6X4/M+X024VVatHCr+xnx9j6QGSdrKF1Tu91s77X78IVY5SY9kRB6DEBcBAzQCSTwBOxLz0/JvEEvkHXYsdrOByWKi9zWt9iR9QJPt9eoKNladYJeF6aJam+m/341fAgi5P/P06/hNPA7r3vuW7irZhamn0zuimqqjAMDykTiE78uPpEowC7IQI0xC4IAzERWJLAo+EbUEbQ0eqWw1Iu2FLwMhGnpewFOlrKbjoBz0uzlHWFvgvYohe3hAUnI4wMXgbZKu2LO8RbL6sPyZ28ETRnywslkuo+7ZfYMzT2r2UXxP7FvE93c13kccEA4ubVEbuBC4iHJ2ASkhhiU3qxJ07I3bd/AZj8wCupFAAA</values>
@@ -460,10 +460,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 12:36:32</sys_created_on>
         <sys_id>a48756e1936c475071a1f6fa3d03d636</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>a98b8caa-5c54-4fa6-900c-6faa7a64adf5</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VVXWviQBT9KzLPEhKjYn1bFGGh24Jd+tLthsnMjQ5MPjofVlf873uTTGKw0lroPsj65P2aOed4j/O0J4KTKRkC94ObYMzCIAwHvj+YDIN4HMbBgIcUICB9ktEUsFMByxXHeEOlLRP7/UwBNcCjwGNWKcjM4YB1LnQh6e7RtWGGrYXkWCfTp+c+KajCEw0oMt2flC6FJGkMEluXDaZTjGZXlDHPmU0RVySa5K2bnLtK7/scKzhUwgn8PoGtgYwDAkmo1NAnKc04NbnakalRFhNImt9nctd2rEVmaqIp3WrxB28e+mVfAsiMORHaMHIC1elkTg19wJOZsarVKxcMdK0Jh4RaaWbdXN1wXxiRZ/WIobFspnNp0+yuVoS0B3R+D6sRBBQlzxJ5TSt5WOevywbkQmSVJI6izBmVbUSNUSK2poSzJyCh0jilRSGyVVSofCOqYYSSeiuJgZfI/BXv1GKVeZSVuD1UlXoLzM+r9CNVoiTxA4/B4UOf6J2eSar1kQpqGL3YEklNzFGIKhUqCaJqE8phpkRhvuFVG3DAD3239PHovQ1jN8eF6px5XPxtFEyGo7E/ihCPzXjkN18UvFjQ5q0JllW9t2zrn7PEBYAbS/ysFuE8AeeKN7nb7mzvri44T4y+zBOTa/KEo3H1pvjICv7g3T/bziZV2687NtAG//x/Wd8P+fA3IkK4FeWVym1R5888ER7DeIWr4ynQudyAqgfOPR3/4IbP+e4CdRrfLQRIrs/I1ZgOUqRmIKrlOzGeK/YeXbF9kL7MfcHYrz5X5MH/5l16/guxQtWbjgkAAA==</values>
@@ -484,10 +484,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 12:36:31</sys_created_on>
         <sys_id>e48756e1936c475071a1f6fa3d03d630</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>refundnow.user</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:21:13</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:33</sys_updated_on>
         <ui_id>ff92a3a1-cdad-4e02-9ae1-ce4d8df567f7</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VWXW/aMBT9K8hPncSihC9R9jSVVdrUtRKdeCmdZeIbcOc4qe3QMsR/33WcBARd10p9qcYL+H75nMM9gZsNEZyMSA94GJ1Gg7gbdbudMOwMe9F80J1HHd5lABFpE8VSwEoNcaY5nldMFi6w2ZxpYBY4jYK40BqU3W4xz4XJJVtPqzKMxEshOebJ6Oa2TXKmcaIFTUabg9RLIUk2B4mlkxrTIUa7zt2ZZ3GRIi4q6uBF1TmuMq2vY8xgk4MThW0CjxYUBwSSMGmgTVKmOLOZXpOR1QUGkDS/UnLdVCyFsp5oyh6N+I0390JXlwAyiysRmiOtBPLhZMwsu8bJsS10o1cmYjBeEw4JK6Q924/5gqvcikz5Fsvmsu7OZJGqS68IaQbsfR+FQRCQO54OuaeVXC+zh0kN8lyoUpKKosxiJpsTs1aLeWEdnA0BCaXGKctzoRY019lKlM0IJQ0WEg9BIrMHvNOIhQpY7HAHqCoLzjE+LsNTpoUj8R3HYPO2TczanElmzI4KakjvC4fEE6so0FKFUgJaboJrjrXI7We8agUV8G27Wvp5/7kNi093C7U3c7f4jzQa9vqDsE8RT6E4DesPGu4LMPbYBJMy35o0+ddZ4gWAa0v8KBfhaQKVK45iF/u9rUufqDzRfzNPDN+TJyoa794U/7JC2Hn2Ybu3SeX2mz0bGIsP/1kRhl0+/KnhDkoG6AFmMuXjCf/oLwd+7IlX97/OMy9gVnvmXIDk5gmqtWEgReAWqKd+YJoq2ZpWyebH5M2cEw3C8vWO/PMf/KZ4ij7mMB+usIs914FrpluHTS2/+K2EU8cF2dAepTLLftEip/7/TVC9oRJOJBMswH7LCq2Y/KKsXp9EHz7N1N8mH8YDXBxhT2ZkNlMz8lRnYJYisSc+hRuljmfcZULtRqCOhq2AN+ux3W5v/wCgdDxpcgoAAA==</values>
@@ -513,10 +513,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 12:36:31</sys_created_on>
         <sys_id>208756e1936c475071a1f6fa3d03d62e</sys_id>
-        <sys_mod_count>18</sys_mod_count>
+        <sys_mod_count>19</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:54</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:02</sys_updated_on>
         <ui_id>613d6214-ad77-4723-862d-cf318c478c9e</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1UTW/bMAz9K4HPjuHvprkVGwoUWFegLXrZCoOW6USbLHmSnDQL8t9H2U4atOk2DD3uZj1S5HvUo7ee6mzbWXOvLozhC+nNvzz6HpcOo++tJ6FBb+4xJStuuZJFD/jeCkTnAlf15BokLFBPbrFttVqhoXDFTStg8/D7LLbkotI4dm1BU22L2ptvX4TspsVCQImCit1ZzeWCrvOKTnUIdXTOIpbEeRKHYTxLozJPyiiuEkBIKG9/8cNexORTj/hvqnP9CDf7TkpXjlYU+h4+WZQVUusahEHfa0BWYJXeHBCNUN1I8QwsubRUznPJT4b/pNpxlrnEGkkjwyF4OBbj+AaYLRVneNM6ggNioRTjHaZE18jPgw43eKyhE3Y/eEI6Q/WwdaQdi5FSfbdU69t9w0sue4FjUCgG4nACS2MoO0tPRg+DAhsqVDTQtjScwj0m7y8TlyZYCDoEtVBrauocFQBzxAOaEQSXhH/s4QfQ3Km4pjJ0eaBZguGs6N1H5awmCbt+LMWPzhEaBI5SimEalGCY5q29oD4rHFnv/NfWPXLtdpuHLGMwS6d5wnCaYpZNZ7O8mubRWVqV+SyG9CyA3qogCmPB4m73tQvDhFz5DZklB7yy+XuVfY+9OIeszqIwO70XaX5qL05sxNvLEP9hGdzz/eUuhGH4fxmOl4GbYjD1qK1v/s+78OiMP3Qwg28qZNwQkXuHXe3/9i6wIQNwdgytlf7uJDxju19gPByYNwYAAA==</values>
@@ -540,10 +540,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 12:36:32</sys_created_on>
         <sys_id>248756e1936c475071a1f6fa3d03d634</sys_id>
-        <sys_mod_count>21</sys_mod_count>
+        <sys_mod_count>22</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:54</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:02</sys_updated_on>
         <ui_id>b36aacbd-c53c-499e-8813-46db37f38ffb</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -613,7 +613,7 @@
         <description>Refund Request Lifecycle</description>
         <flow_priority/>
         <internal_name>refund_request_lifecycle</internal_name>
-        <label_cache>[{"name":"33b0ac1e-1870-49e5-95df-37a777b49a3c.record","label":"1 - Update Record➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"dde33f75-f673-49b2-add9-0be02bb1a029":["record"],"6fde89f5-143d-46fa-91a1-0c6a79129ab4":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Refund Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_1845605_refund_0_category","column_name":"resolver_group","usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["assignment_group"]}},{"name":"Created_1.current.state","label":"Trigger - Record Created➛Refund Request Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_1845605_refund_0_refund_request","column_name":"state","choices":[{"used":false,"label":"Requested","image":"","reference":false,"rawLabel":"Requested","selected":false,"missing":false,"value":"1","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Approval","image":"","reference":false,"rawLabel":"Awaiting Approval","selected":false,"missing":false,"value":"2","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Payment","image":"","reference":false,"rawLabel":"Awaiting Payment","selected":false,"missing":false,"value":"4","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Completed","image":"","reference":false,"rawLabel":"Completed","selected":false,"missing":false,"value":"7","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"8","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}}],"usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["state"],"a203fb04-6a3e-4df1-b4bb-f722201f995b":["condition"]}},{"name":"60c5ca84-63ce-4e55-886d-6174db682a47.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"613d6214-ad77-4723-862d-cf318c478c9e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"33b0ac1e-1870-49e5-95df-37a777b49a3c":["record"],"60c5ca84-63ce-4e55-886d-6174db682a47":["record"],"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["record"],"ff92a3a1-cdad-4e02-9ae1-ce4d8df567f7":["record"],"f07c8835-c7a5-481c-b722-854c63bbd543":["record"],"b133c244-f641-4fb5-90f9-ef5e829d3158":["record"],"df251fe2-4f36-44cb-93d8-9085e48b1141":["conditions"]},"attributes":{}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Refund Request Record➛Requester➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"60c5ca84-63ce-4e55-886d-6174db682a47":["approval_conditions"]}}]</label_cache>
+        <label_cache>[{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Refund Request Record➛Requester➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"60c5ca84-63ce-4e55-886d-6174db682a47":["approval_conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"33b0ac1e-1870-49e5-95df-37a777b49a3c":["record"],"60c5ca84-63ce-4e55-886d-6174db682a47":["record"],"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["record"],"ff92a3a1-cdad-4e02-9ae1-ce4d8df567f7":["record"],"f07c8835-c7a5-481c-b722-854c63bbd543":["record"],"b133c244-f641-4fb5-90f9-ef5e829d3158":["record"],"df251fe2-4f36-44cb-93d8-9085e48b1141":["conditions"]},"attributes":{}},{"name":"60c5ca84-63ce-4e55-886d-6174db682a47.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"613d6214-ad77-4723-862d-cf318c478c9e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.state","label":"Trigger - Record Created➛Refund Request Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_1845605_refund_0_refund_request","column_name":"state","choices":[{"used":false,"label":"Requested","image":"","reference":false,"rawLabel":"Requested","selected":false,"missing":false,"value":"1","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Approval","image":"","reference":false,"rawLabel":"Awaiting Approval","selected":false,"missing":false,"value":"2","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Awaiting Payment","image":"","reference":false,"rawLabel":"Awaiting Payment","selected":false,"missing":false,"value":"4","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Completed","image":"","reference":false,"rawLabel":"Completed","selected":false,"missing":false,"value":"7","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"8","parameters":{"name":"x_1845605_refund_0_refund_request","dependent_values":[""]}}],"usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["state"],"a203fb04-6a3e-4df1-b4bb-f722201f995b":["condition"]}},{"name":"Created_1.current.category.resolver_group","label":"Trigger - Record Created➛Refund Request Record➛Category➛Resolver Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_1845605_refund_0_category","column_name":"resolver_group","usedInstances":{"a98b8caa-5c54-4fa6-900c-6faa7a64adf5":["assignment_group"]}},{"name":"33b0ac1e-1870-49e5-95df-37a777b49a3c.record","label":"1 - Update Record➛Refund Request Record","reference":"x_1845605_refund_0_refund_request","reference_display":"Refund Request","type":"reference","base_type":"reference","usedInstances":{"dde33f75-f673-49b2-add9-0be02bb1a029":["record"],"6fde89f5-143d-46fa-91a1-0c6a79129ab4":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
         <master>true</master>
         <name>Refund Request Lifecycle</name>
         <natlang/>
@@ -630,7 +630,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>ceff9ae193ac475071a1f6fa3d03d6cb</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -638,7 +638,7 @@
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:57</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:05</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -722,14 +722,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 13:13:30</sys_created_on>
         <sys_id>46ff9ae193ac475071a1f6fa3d03d6e5</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:56</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:05</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -806,14 +806,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 13:13:29</sys_created_on>
         <sys_id>c6ff9ae193ac475071a1f6fa3d03d6cf</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:56</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:05</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1064,10 +1064,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 13:13:30</sys_created_on>
         <sys_id>5effdae193ac475071a1f6fa3d03d635</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:57</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:05</sys_updated_on>
         <ui_id>613d6214-ad77-4723-862d-cf318c478c9e</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1V207bQBD9lWifnciX2ATeUBASEhQJEC8tssbrcbLtZtfdXSekUf69s7YTIkgvqDz2LXvmds54jrJhunF14+yDPrdWzBQ7+/wUMKE8Rr83TMEC2RnjWpXCCa3yFgjYEmTjA1fV4AYUzNAM7rCujV6ipXApbC1h/fj7LD4XsjTYT63BUG+Hhp1tXoVESU2qEKrolEc8ibMkDsN4Mo6KLCmiuEwAIaGGEgqUlDrd0R1ct0jwSx1uXXvcOiPUrH9f913ud6A2pWcVhQHDZ4eqROJTgbQYsAWoEpw26z1iEMpbJV+AuVCO2jGf/GzFDxoYp6lPrJAkcuyC+2feb6+DqwtwQFQa7hrTp/K5Fhxtt5wSK2ikmx5iXcJt7aV2JQ4KuavWslmoT91G2L7B7mMR0lgigbVX6qn3Oqr7uV7d7VheCtVupQ9KzUHuX+Bod0XjPJ8NQ4kLapQvoK5po7k/ANEWE5fFaCbpMaqkXtFQf4Uj4J74iBYLo0vCL1r4EYzwKm6oDRV3NAuwguftxVI7WhOybcDs2k4lWPsikrabf288xU5yLy7v9uNLuBG1O6fJS+x1bIO3Bji4/c0mC3nKYTIeZgnH4RjTdDiZZOUwi07GZZFNYhifjKA9eJC5deBwu/3ShGFCt/0VuaNDemOWj2r7PnedQlqlUZged9c4O+auI756p6XiP1jKf8+/dFQYhv8t9c+WEjbvjNBra4d/oKOevH26mftdc2GJ2oPHrnb/PD6wpuMS/BBaafPNi3rBtj8BXDKZ1MMGAAA=</values>
@@ -1091,10 +1091,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 13:13:30</sys_created_on>
         <sys_id>daffdae193ac475071a1f6fa3d03d644</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:57</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:05</sys_updated_on>
         <ui_id>b36aacbd-c53c-499e-8813-46db37f38ffb</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -1160,17 +1160,17 @@
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"6affdae193ac475071a1f6fa3d03d6c9","name":"plan","plan_signature":null}}</plan>
         <plan_id>f5a5eb559328075071a1f6fa3d03d6f7</plan_id>
-        <snapshot>053dbead9360875071a1f6fa3d03d664</snapshot>
+        <snapshot>12ced83193ac875071a1f6fa3d03d6a4</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-29 13:13:32</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>6affdae193ac475071a1f6fa3d03d6c9</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-29 15:20:57</sys_updated_on>
+        <sys_updated_on>2026-04-29 22:27:06</sys_updated_on>
         <trigger display_value="">a2ffdae193ac475071a1f6fa3d03d6c6</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=f5a5eb559328075071a1f6fa3d03d6f7"/>
