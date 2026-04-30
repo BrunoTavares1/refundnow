@@ -13,7 +13,7 @@
         <mobile_title>Categories</mobile_title>
         <mobile_view_name>Mobile</mobile_view_name>
         <name>x_1845605_refund_0_category</name>
-        <order>300</order>
+        <order>600</order>
         <override_menu_roles>false</override_menu_roles>
         <query/>
         <report/>
@@ -25,7 +25,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>9c0a69d99368c35071a1f6fa3d03d6e7</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Categories</sys_name>
         <sys_overrides/>
         <sys_package display_value="RefundNow" source="x_1845605_refund_0">15f3090193e4435071a1f6fa3d03d673</sys_package>
@@ -33,7 +33,7 @@
         <sys_scope display_value="RefundNow">15f3090193e4435071a1f6fa3d03d673</sys_scope>
         <sys_update_name>sys_app_module_9c0a69d99368c35071a1f6fa3d03d6e7</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-28 14:40:00</sys_updated_on>
+        <sys_updated_on>2026-04-30 13:10:16</sys_updated_on>
         <timeline_page/>
         <title>Categories</title>
         <uncancelable>false</uncancelable>
